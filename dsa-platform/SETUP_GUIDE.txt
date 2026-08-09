@@ -1,0 +1,163 @@
+# 🚀 DSA Interactive Learning Platform - Kurulum Talimatları
+
+## 📥 İndirme ve Kurulum
+
+### Adım 1: ZIP Dosyasını İndirin
+- `dsa-platform.zip` dosyasını bilgisayarınıza indirin
+
+### Adım 2: ZIP'i Çıkarın
+- ZIP dosyasına sağ tıklayın
+- "Extract All" / "Tümünü Çıkart" seçeneğini seçin
+- İstediğiniz bir klasöre çıkartın
+
+### Adım 3: Visual Studio Code'da Açın
+1. Visual Studio Code'u açın
+2. File → Open Folder
+3. `dsa-platform` klasörünü seçin
+
+### Adım 4: Projeyi Çalıştırın
+
+**Seçenek 1: Live Server ile (Önerilen)**
+1. VS Code'da "Live Server" extension'ını yükleyin (eğer yoksa)
+2. `index.html` dosyasına sağ tıklayın
+3. "Open with Live Server" seçin
+4. Tarayıcınızda otomatik açılacak!
+
+**Seçenek 2: Direkt Tarayıcıda Açma**
+1. `index.html` dosyasına çift tıklayın
+2. Veya dosyaya sağ tıklayıp "Open with" → Chrome/Firefox/Edge seçin
+
+---
+
+## 📁 Proje Yapısı
+
+```
+dsa-platform/
+├── index.html              ← Ana sayfa (bunu açın!)
+├── README.md               ← Detaylı dokümantasyon
+├── SETUP_GUIDE.txt         ← Bu dosya
+│
+├── css/
+│   ├── main.css           ← Ana stiller ve tema
+│   ├── sidebar.css        ← Menü stilleri
+│   └── visualizations.css ← Görselleştirme stilleri
+│
+├── js/
+│   ├── main.js            ← Ana JavaScript kodu
+│   │
+│   ├── datastructures/
+│   │   ├── avl.js         ← AVL Tree
+│   │   └── bst.js         ← BST (placeholder)
+│   │
+│   ├── algorithms/
+│   │   ├── bubblesort.js  ← Bubble Sort
+│   │   └── binarysearch.js ← Binary Search
+│   │
+│   └── challenge/
+│       └── challenge.js   ← Challenge Mode
+│
+└── assets/
+    └── images/            ← Görsel dosyaları buraya
+```
+
+---
+
+## 🎮 Nasıl Kullanılır?
+
+1. **Ana Sayfa**: Platform açıldığında DSA hakkında genel bilgiler göreceksiniz
+
+2. **Soldaki Menü**: 
+   - Data Structures (AVL Trees, BST, vs.)
+   - Sorting Algorithms (Bubble Sort, vs.)
+   - Search Algorithms (Binary Search, vs.)
+   - Challenge Mode (en altta)
+
+3. **Modül Seçimi**: 
+   - İstediğiniz konuya tıklayın
+   - Sağ tarafta görselleştirme açılacak
+
+4. **İnteraktif Kullanım**:
+   - Input alanlarına sayı girin
+   - Insert/Delete/Search butonlarını kullanın
+   - Animation speed'i ayarlayın
+   - Random data oluşturun
+
+5. **Challenge Mode**:
+   - En alttaki "Challenge Mode" butonuna tıklayın
+   - Bir challenge türü seçin
+   - Sorulara cevap verin
+   - Puanınızı görün!
+
+---
+
+## ⚙️ Gereksinimler
+
+- **Tarayıcı**: Chrome, Firefox, Safari, veya Edge (Modern tarayıcı)
+- **Internet**: Sadece Google Fonts için (offline da çalışır)
+- **Özel Kurulum**: GEREKL̇ DEĞİL! Hiçbir şey yüklemenize gerek yok
+
+---
+
+## 🎨 Tema Değiştirme
+
+- Sağ üstteki ☀️/🌙 butonuna tıklayarak dark/light tema arasında geçiş yapın
+- Tercihınız tarayıcıda kaydedilir
+
+---
+
+## 🐛 Sorun Giderme
+
+**Problem**: CSS/JS yüklenmiyor, sadece düz metin görünüyor
+**Çözüm**: 
+1. Tüm klasör yapısının doğru olduğundan emin olun
+2. `index.html` dosyasını doğrudan tarayıcıda açmayın, Live Server kullanın
+3. Veya dosya yollarının doğru olduğunu kontrol edin
+
+**Problem**: Animasyonlar çalışmıyor
+**Çözüm**: Modern bir tarayıcı kullandığınızdan emin olun (Chrome önerilir)
+
+**Problem**: Fontlar yüklenmiyor
+**Çözüm**: Internet bağlantınızı kontrol edin (Google Fonts için gerekli)
+
+---
+
+## 📚 Öğrenme Yolu
+
+### Yeni başlayanlar için önerilen sıra:
+1. **Binary Search** → En basit, anlaması kolay
+2. **Bubble Sort** → Sıralama mantığını öğrenin
+3. **AVL Tree** → Ağaç yapılarını keşfedin
+4. **Challenge Mode** → Bilginizi test edin!
+
+---
+
+## 💡 İpuçları
+
+- Animasyon hızını yavaşlatarak adımları daha iyi anlayın
+- Her modülün altındaki metrics'lere dikkat edin (comparisons, swaps, etc.)
+- Random data oluşturarak farklı senaryoları test edin
+- Challenge mode'da skorunuzu artırmaya çalışın
+
+---
+
+## 🔧 Geliştirme
+
+Kendi modüllerinizi eklemek isterseniz:
+
+1. `js/algorithms/` veya `js/datastructures/` klasörüne yeni dosya ekleyin
+2. Mevcut modülleri örnek alın
+3. `index.html`'de script tag'ini ekleyin
+4. `js/main.js`'de navigation handler'a ekleyin
+
+---
+
+## 📞 Yardım
+
+Herhangi bir sorun yaşarsanız:
+- README.md dosyasını okuyun
+- Tarayıcı console'unu kontrol edin (F12)
+- Dosya yapısının doğru olduğundan emin olun
+
+---
+
+**İyi Öğrenmeler! 🎓✨**
